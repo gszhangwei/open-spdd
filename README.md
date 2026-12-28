@@ -315,6 +315,7 @@ The following commands are available as beta — not installed by default, but c
 
 | Command            | Description                                                                           |
 | ------------------ | ------------------------------------------------------------------------------------- |
+| `spdd-clarify`     | Challenge and clarify a raw requirement before story decomposition, recording confirmed assumptions and open questions |
 | `spdd-story`       | Decompose feature requirements into INVEST-compliant stories with acceptance criteria |
 | `spdd-code-review` | Review code against REASONS-Canvas, detecting intent drift and violations             |
 | `spdd-api-test`    | Generate self-contained shell scripts with cURL commands for API testing              |
@@ -325,6 +326,7 @@ The following commands are available as beta — not installed by default, but c
 openspdd list --optional
 
 # Install a specific optional command
+openspdd generate spdd-clarify
 openspdd generate spdd-story
 openspdd generate spdd-code-review
 openspdd generate spdd-api-test
