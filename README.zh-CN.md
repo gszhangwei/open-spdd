@@ -323,6 +323,7 @@ Codex 会以项目级 skill 包的形式生成命令模板，输出到 `.agents/
 
 | 命令               | 描述                                                 |
 | ------------------ | ---------------------------------------------------- |
+| `spdd-clarify`     | 在拆解为 Story 前质询并澄清原始需求，记录已确认的假设与待决问题 |
 | `spdd-story`       | 将功能需求拆解为符合 INVEST 原则的 Story，含验收标准 |
 | `spdd-code-review` | 对照 REASONS-Canvas 审查代码，检测意图偏移与约束违规 |
 | `spdd-api-test`    | 生成基于 cURL 的自包含 API 测试脚本                  |
@@ -333,6 +334,7 @@ Codex 会以项目级 skill 包的形式生成命令模板，输出到 `.agents/
 openspdd list --optional
 
 # 安装特定可选命令
+openspdd generate spdd-clarify
 openspdd generate spdd-story
 openspdd generate spdd-code-review
 openspdd generate spdd-api-test
